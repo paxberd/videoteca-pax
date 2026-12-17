@@ -1,0 +1,5 @@
+VIDEOTECA PAX 6.0 — prototipo PWA
+
+Pubblicare index.html, manifest.webmanifest, sw.js e le due icone nella stessa cartella di un hosting statico HTTPS. Non pubblicare il catalogo PAX, ZIP, backup o chiave API. Ad esempio GitHub Pages: creare un repository pubblico, caricare i cinque file, Settings > Pages > Deploy from a branch > main / root.
+Aprire l'indirizzo HTTPS in Safari, Condividi > Aggiungi alla schermata Home. Aprire dall'icona e attendere la disponibilità offline. Trasferire il PAX nell'app File (preferibilmente Sul mio iPhone/iPad), aprire Impostazioni nella PWA e importarlo. Controllare i conteggi e riaprire in modalità aereo. Conservare il PAX: iOS può eliminare dati locali.
+Aggiornamenti: per ora solo sostituzione integrale tramite nuovo PAX; nessun pacchetto differenziale. Conservare il Manager 5.4 su Windows.
